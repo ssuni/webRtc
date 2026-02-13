@@ -1,0 +1,1 @@
+{"version":3,"file":"webrtc.module.js","sourceRoot":"","sources":["../../src/webrtc/webrtc.module.ts"],"names":[],"mappings":";;;;;;;;;AAAA,2CAAwC;AACxC,qDAAiD;AACjD,2DAAuD;AACvD,iDAA6C;AAC7C,2DAAuD;AAKhD,IAAM,YAAY,GAAlB,MAAM,YAAY;CAAG,CAAA;AAAf,oCAAY;uBAAZ,YAAY;IAHxB,IAAA,eAAM,EAAC;QACN,SAAS,EAAE,CAAC,8BAAa,EAAE,oCAAgB,EAAE,0BAAW,EAAE,oCAAgB,CAAC;KAC5E,CAAC;GACW,YAAY,CAAG"}
